@@ -1,0 +1,58 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "admin@test.com",
+      "password": "123456",
+      "name": "Admin User"
+    },
+    {
+      "id": 2,
+      "email": "user@test.com",
+      "password": "123456",
+      "name": "Test User"
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Apprendre React",
+      "description": "Comprendre les hooks et les composants",
+      "completed": false,
+      "userId": 1,
+      "createdAt": "2026-01-01"
+    },
+    {
+      "id": 2,
+      "title": "Configurer Tailwind",
+      "description": "Mettre en place l'environnement CSS",
+      "completed": true,
+      "userId": 1,
+      "createdAt": "2026-01-02"
+    },
+    {
+      "id": 3,
+      "title": "Créer un dashboard",
+      "description": "Développer une interface utilisateur responsive",
+      "completed": false,
+      "userId": 2,
+      "createdAt": "2026-01-03"
+    },
+    {
+      "id": 4,
+      "title": "Implémenter l'authentification",
+      "description": "Mettre en place le système de connexion",
+      "completed": true,
+      "userId": 2,
+      "createdAt": "2026-01-04"
+    },
+    {
+      "id": 5,
+      "title": "Tester l'application",
+      "description": "Vérifier toutes les fonctionnalités",
+      "completed": false,
+      "userId": 1,
+      "createdAt": "2026-01-05"
+    }
+  ]
+}
