@@ -1,0 +1,178 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@test.com",
+      "password": "123456",
+      "name": "Admin User"
+    },
+    {
+      "id": "2",
+      "email": "user@test.com",
+      "password": "123456",
+      "name": "Test User"
+    }
+  ],
+  "tasks": [
+    {
+      "title": "Apprendre Reactjs",
+      "description": "Comprendre les hooks et les composants et autre",
+      "completed": false,
+      "userId": 1,
+      "createdAt": "2026-02-01",
+      "id": "1"
+    },
+    {
+      "title": "Configurer Tailwind",
+      "description": "Mettre en place l'environnement CSS",
+      "completed": true,
+      "userId": 1,
+      "createdAt": "2026-02-01",
+      "id": "2"
+    },
+    {
+      "title": "Créer un dashboard",
+      "description": "Développer une interface utilisateur responsive",
+      "completed": true,
+      "userId": 2,
+      "createdAt": "2026-02-02",
+      "id": "3"
+    },
+    {
+      "id": "4",
+      "title": "Implémenter l'authentification",
+      "description": "Mettre en place le système de connexion",
+      "completed": true,
+      "userId": 2,
+      "createdAt": "2026-01-04"
+    },
+    {
+      "id": "2b3b",
+      "title": "PHP",
+      "description": "Pour bien comprendre  laravel",
+      "completed": false,
+      "userId": 1,
+      "createdAt": "2026-02-01"
+    },
+    {
+      "id": "60b2",
+      "title": "fdghj",
+      "description": "dfghjk",
+      "completed": true,
+      "userId": 1,
+      "createdAt": "2026-02-01"
+    },
+    {
+      "id": "c436",
+      "title": "js",
+      "description": "js",
+      "completed": true,
+      "userId": 2,
+      "createdAt": "2026-02-01"
+    },
+    {
+      "id": "73e4",
+      "title": "Delectus quis sequi",
+      "description": "Quis suscipit quisqu",
+      "completed": false,
+      "userId": 2,
+      "createdAt": "2026-02-01"
+    },
+    {
+      "id": "5bb5",
+      "title": "Deserunt quo enim es",
+      "description": "Iusto anim animi vi",
+      "completed": true,
+      "userId": 2,
+      "createdAt": "2026-02-01"
+    },
+    {
+      "id": "f890",
+      "title": "Blanditiis voluptate",
+      "description": "Excepturi explicabo",
+      "completed": true,
+      "userId": 2,
+      "createdAt": "2026-02-01"
+    },
+    {
+      "id": "5ce3",
+      "title": "Ad molestiae et quid",
+      "description": "Assumenda veritatis",
+      "completed": true,
+      "userId": 2,
+      "createdAt": "2026-02-01"
+    },
+    {
+      "id": "499c",
+      "title": "Maths",
+      "description": "Pour passer unconcours scientifique",
+      "completed": false,
+      "userId": 2,
+      "createdAt": "2026-02-02"
+    },
+    {
+      "id": "9186",
+      "title": "physique",
+      "description": "lorem",
+      "completed": true,
+      "userId": 2,
+      "createdAt": "2026-02-02"
+    },
+    {
+      "id": "19e1",
+      "title": "Aut tempor aut dolor",
+      "description": "Rerum incididunt min",
+      "completed": true,
+      "userId": 2,
+      "createdAt": "2026-02-02"
+    },
+    {
+      "id": "8bdd",
+      "title": "Est non corrupti c",
+      "description": "Quia facere rerum ac",
+      "completed": false,
+      "userId": 2,
+      "createdAt": "2026-02-02"
+    },
+    {
+      "id": "3fa2",
+      "title": "Qui qui velit dolore",
+      "description": "Voluptatibus error o",
+      "completed": true,
+      "userId": 2,
+      "createdAt": "2026-02-02"
+    },
+    {
+      "id": "7903",
+      "title": "Ex eos voluptatem t",
+      "description": "Ad qui vel lorem eos",
+      "completed": false,
+      "userId": 1,
+      "createdAt": "2026-02-02"
+    },
+    {
+      "id": "8252",
+      "title": "Minus ipsum ducimus",
+      "description": "Nostrud optio fugia",
+      "completed": true,
+      "userId": 1,
+      "createdAt": "2026-02-02"
+    },
+    {
+      "id": "704c",
+      "title": "Quasi id irure magni",
+      "description": "Animi itaque conseq",
+      "completed": false,
+      "userId": 1,
+      "createdAt": "2026-02-02"
+    },
+    {
+      "id": "85f4",
+      "title": "Dolor quo et nostrud",
+      "description": "Fuga Ullam reprehen",
+      "completed": true,
+      "userId": 1,
+      "createdAt": "2026-02-02"
+    }
+  ]
+}
