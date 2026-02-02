@@ -43,4 +43,32 @@ You don't have to ever use `eject`. The curated feature set is suitable for smal
 json-server --watch db.json --port 3001
 
 `
+#### --------------------------------------------------
 
+1. ## Renommer la branch local master en main
+git branch -m master main
+
+## ou
+# Configurez Git pour créer 'main' par défaut au lieu de 'master'
+git config --global init.defaultBranch main
+
+# Vérifiez la configuration
+git config --global init.defaultBranch
+# Devrait afficher: main
+#### ---------------------------------------
+
+2. #  créez d'abord une branche pour chaque fonctionnalité
+git checkout -b feature/fonctionnalité
+
+3. # Ajoutez les fichiers modifiés
+git add .
+
+4. # Committez avec un message clair
+git commit -m " message"
+
+5. ## merge  sur la brach principal
+git checkout main
+git merge feature/feature/fonctionnalité
+
+# 5. Poussez les changements
+git push -u origin main
